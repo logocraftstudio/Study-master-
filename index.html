@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Study Master - MP Board Class 10 और 12 के लिए notes, practice questions और online quizzes.">
+<meta name="theme-color" content="#102a56">
+<title>Study Master | पढ़ाई अब आसान</title>
+<style>
+:root{--navy:#102a56;--blue:#2563eb;--sky:#eaf2ff;--ink:#172033;--muted:#65728a;--bg:#f6f8fc;--white:#fff;--line:#e5eaf2;--green:#0f9d70}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #0b1d3c22}
+.nav{max-width:1120px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:1.35rem;font-weight:850;letter-spacing:.2px}.brand span{color:#8fc2ff}
+nav{display:flex;gap:18px;align-items:center}nav a{color:#e9f1ff;text-decoration:none;font-size:.94rem}nav a:hover{color:#9ecbff}
+.menu{display:none;background:#ffffff18;border:1px solid #ffffff44;color:white;border-radius:9px;padding:7px 10px;font-size:1.1rem}
+.hero{background:linear-gradient(120deg,#102a56,#1d4e9a);color:white;padding:64px 20px 58px}
+.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.eyebrow{color:#b9d7ff;font-weight:700;font-size:.9rem}.hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.13;margin:12px 0}.hero p{color:#e0eaff;max-width:620px;font-size:1.05rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;border:0;border-radius:11px;padding:11px 17px;font-weight:750;text-decoration:none;cursor:pointer;background:var(--blue);color:white}.btn.light{background:white;color:var(--navy)}.btn.outline{background:transparent;border:1px solid #ffffff80;color:white}
+.hero-card{background:#ffffff13;border:1px solid #ffffff35;border-radius:20px;padding:24px;backdrop-filter:blur(6px)}.hero-card .big{font-size:3rem}.hero-card strong{display:block;font-size:1.15rem}.hero-card p{font-size:.92rem;margin-bottom:0}
+.container{max-width:1120px;margin:auto;padding:42px 20px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}.section-head h2{margin:0;color:var(--navy);font-size:1.7rem}.section-head p{margin:4px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:21px;box-shadow:0 6px 20px #1d35570a}.card h3{margin:8px 0 6px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.94rem}.emoji{font-size:1.8rem}
+.card .btn{margin-top:15px;font-size:.9rem;padding:9px 13px}
+.search-wrap{display:flex;gap:10px;margin:18px 0 22px}.search-wrap input{flex:1;min-width:0;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;background:white}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}.chip{border:1px solid #d8e1f0;background:white;color:var(--navy);padding:7px 12px;border-radius:30px;cursor:pointer}.chip.active{background:var(--navy);color:white}
+.resource{display:flex;justify-content:space-between;align-items:center;gap:15px}.resource small{color:var(--muted)}
+.quizbox{background:white;border:1px solid var(--line);border-radius:17px;padding:24px;max-width:760px}.question{font-weight:750;font-size:1.1rem;margin:8px 0 15px}.option{display:block;width:100%;text-align:left;padding:12px 14px;margin:9px 0;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;font:inherit}.option:hover{border-color:var(--blue);background:var(--sky)}.option.correct{border-color:var(--green);background:#e8f8f2}.option.wrong{border-color:#d9534f;background:#fff0ef}.feedback{font-weight:700;margin-top:12px}.muted{color:var(--muted)}
+.band{background:var(--sky);border:1px solid #d6e5ff;border-radius:18px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer{background:#0b1d3c;color:#dce7f9;padding:32px 20px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{margin:5px 0;color:#aebed8;font-size:.9rem}
+.hidden{display:none!important}
+@media(max-width:760px){.hero-inner{grid-template-columns:1fr}.hero{padding:48px 18px}.grid{grid-template-columns:1fr 1fr}nav{display:none;position:absolute;left:0;right:0;top:58px;background:var(--navy);padding:16px 22px;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.section-head{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.container{padding:32px 16px}.resource{align-items:flex-start;flex-direction:column}.band{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">📘 Study <span>Master</span></div>
+  <button class="menu" id="menuBtn" aria-label="मेन्यू खोलें">☰</button>
+  <nav id="navLinks"><a href="#home">होम</a><a href="#classes">क्लास</a><a href="#materials">स्टडी मटेरियल</a><a href="#quiz">ऑनलाइन टेस्ट</a><a href="#about">हमारे बारे में</a><a href="#contact">संपर्क</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+ <div><div class="eyebrow">MP BOARD • LEARN • PRACTICE • IMPROVE</div>
+  <h1>पढ़ाई अब होगी<br>और भी आसान!</h1>
+  <p>Study Master पर अपनी क्लास चुनें, विषयों की तैयारी करें और छोटे ऑनलाइन क्विज़ से खुद को परखें।</p>
+  <div class="actions"><a class="btn light" href="#classes">पढ़ाई शुरू करें</a><a class="btn outline" href="#quiz">क्विज़ दें</a></div>
+ </div>
+ <div class="hero-card"><div class="big">🎓</div><strong>आपकी पढ़ाई, आपकी रफ्तार</strong><p>सरल भाषा में अभ्यास और तैयारी के लिए एक स्टूडेंट-फ्रेंडली प्लेटफॉर्म।</p></div>
+</div></section>
+
+<section class="container" id="classes">
+ <div class="section-head"><div><h2>अपनी क्लास चुनें</h2><p>अपनी कक्षा के अनुसार पढ़ाई की शुरुआत करें।</p></div></div>
+ <div class="grid">
+  <article class="card"><div class="emoji">📗</div><h3>कक्षा 10वीं</h3><p>MP Board कक्षा 10 के लिए विषयवार अभ्यास और तैयारी।</p><a class="btn" href="#materials" data-filter="10">मटेरियल देखें</a></article>
+  <article class="card"><div class="emoji">📘</div><h3>कक्षा 12वीं</h3><p>कक्षा 12 के विद्यार्थियों के लिए रिवीजन और प्रैक्टिस।</p><a class="btn" href="#materials" data-filter="12">मटेरियल देखें</a></article>
+  <article class="card"><div class="emoji">📝</div><h3>सामान्य अभ्यास</h3><p>सामान्य ज्ञान और बेसिक विषयों के छोटे टेस्ट।</p><a class="btn" href="#quiz">टेस्ट शुरू करें</a></article>
+ </div>
+</section>
+
+<section class="container" id="materials">
+ <div class="section-head"><div><h2>स्टडी मटेरियल</h2><p>क्लास और विषय के अनुसार सामग्री खोजें।</p></div></div>
+ <div class="search-wrap"><input id="searchInput" type="search" placeholder="जैसे: कक्षा 12 गणित..." aria-label="मटेरियल खोजें"></div>
+ <div class="filters"><button class="chip active" data-class="all">सभी</button><button class="chip" data-class="10">कक्षा 10</button><button class="chip" data-class="12">कक्षा 12</button><button class="chip" data-class="general">सामान्य</button></div>
+ <div class="grid" id="materialGrid">
+  <article class="card material" data-class="10" data-search="कक्षा 10 गणित गणित अभ्यास"><div class="emoji">➗</div><h3>कक्षा 10 – गणित</h3><p>सूत्रों का रिवीजन और अभ्यास प्रश्न।</p><small class="muted">अभ्यास सामग्री</small></article>
+  <article class="card material" data-class="10" data-search="कक्षा 10 विज्ञान विज्ञान अभ्यास"><div class="emoji">🔬</div><h3>कक्षा 10 – विज्ञान</h3><p>मुख्य टॉपिक और अभ्यास के लिए सेक्शन।</p><small class="muted">अभ्यास सामग्री</small></article>
+  <article class="card material" data-class="12" data-search="कक्षा 12 गणित सर्णिक determinant"><div class="emoji">📐</div><h3>कक्षा 12 – गणित</h3><p>सर्णिक, आव्यूह और अन्य टॉपिक का अभ्यास।</p><small class="muted">अभ्यास सामग्री</small></article>
+  <article class="card material" data-class="12" data-search="कक्षा 12 हिंदी हिंदी"><div class="emoji">📖</div><h3>कक्षा 12 – हिंदी</h3><p>पाठ्यक्रम रिवीजन और लेखन अभ्यास।</p><small class="muted">अभ्यास सामग्री</small></article>
+  <article class="card material" data-class="12" data-search="कक्षा 12 अंग्रेजी english grammar"><div class="emoji">🔤</div><h3>कक्षा 12 – अंग्रेज़ी</h3><p>व्याकरण और भाषा अभ्यास।</p><small class="muted">अभ्यास सामग्री</small></article>
+  <article class="card material" data-class="general" data-search="सामान्य ज्ञान gk"><div class="emoji">🌍</div><h3>सामान्य ज्ञान</h3><p>सामान्य ज्ञान के छोटे प्रश्नों का अभ्यास।</p><small class="muted">अभ्यास सामग्री</small></article>
+ </div>
+ <p id="noResults" class="muted hidden">इस खोज के लिए अभी कोई सामग्री नहीं मिली।</p>
+ <p class="muted" style="font-size:.86rem;margin-top:16px">नोट: ये सेक्शन वेबसाइट का शुरुआती ढाँचा हैं। असली नोट्स/PDF जोड़ने के लिए अपनी तैयार सामग्री अपलोड करनी होगी।</p>
+</section>
+
+<section class="container" id="quiz">
+ <div class="section-head"><div><h2>ऑनलाइन क्विज़</h2><p>एक छोटा अभ्यास टेस्ट देकर अपना स्कोर देखें।</p></div></div>
+ <div class="quizbox">
+  <div class="muted" id="quizCount">प्रश्न 1 / 5</div><div class="question" id="question">भारत की राजधानी क्या है?</div>
+  <div id="options"></div><div class="feedback" id="feedback" aria-live="polite"></div>
+  <div class="actions"><button class="btn" id="nextBtn" disabled>अगला प्रश्न</button><button class="btn outline" style="color:var(--navy);border-color:var(--line)" id="restartBtn">फिर से शुरू करें</button></div>
+  <div id="score" class="feedback"></div>
+ </div>
+</section>
+
+<section class="container" id="about"><div class="band"><div><h2 style="margin:0;color:var(--navy)">Study Master के बारे में</h2><p class="muted" style="margin:5px 0 0">विद्यार्थियों के लिए आसान और व्यवस्थित पढ़ाई का मंच।</p></div><div class="emoji">💡 📚</div></div></section>
+<section class="container" id="contact"><div class="section-head"><div><h2>संपर्क करें</h2><p>सुझाव या सवाल भेजने के लिए ईमेल लिंक का उपयोग करें।</p></div></div>
+ <div class="card"><h3>हमसे जुड़ें</h3><p>अपना ईमेल पता वेबसाइट में जोड़ने के बाद यह संपर्क बटन चालू किया जा सकता है।</p><a class="btn" href="mailto:">ईमेल लिखें</a></div>
+</section>
+</main>
+<footer><div class="foot"><div><strong>📘 Study Master</strong><p>सीखें • अभ्यास करें • आगे बढ़ें</p></div><div><p>© <span id="year"></span> Study Master. सर्वाधिकार सुरक्षित।</p><p>यह एक शैक्षणिक अभ्यास वेबसाइट है।</p></div></div></footer>
+
+<script>
+const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+
+let activeClass='all';
+function filterMaterials(){
+ const q=document.getElementById('searchInput').value.trim().toLowerCase();
+ let shown=0;
+ document.querySelectorAll('.material').forEach(el=>{
+  const classOk=activeClass==='all'||el.dataset.class===activeClass;
+  const text=(el.dataset.search+' '+el.innerText).toLowerCase();
+  const searchOk=!q||text.includes(q);
+  el.classList.toggle('hidden',!(classOk&&searchOk));
+  if(classOk&&searchOk)shown++;
+ });
+ document.getElementById('noResults').classList.toggle('hidden',shown!==0);
+}
+document.querySelectorAll('.chip').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.chip').forEach(b=>b.classList.remove('active'));
+ btn.classList.add('active');activeClass=btn.dataset.class;filterMaterials();
+}));
+document.getElementById('searchInput').addEventListener('input',filterMaterials);
+document.querySelectorAll('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{
+ activeClass=btn.dataset.filter;
+ document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.class===activeClass));
+ filterMaterials();
+}));
+
+const questions=[
+ {q:'भारत की राजधानी क्या है?',o:['मुंबई','नई दिल्ली','भोपाल','जयपुर'],a:1},
+ {q:'पानी का रासायनिक सूत्र क्या है?',o:['CO₂','O₂','H₂O','NaCl'],a:2},
+ {q:'12 × 8 कितना होता है?',o:['86','96','108','_inverse'],a:1},
+ {q:'मध्य प्रदेश की राजधानी क्या है?',o:['इंदौर','ग्वालियर','जबलपुर','भोपाल'],a:3},
+ {q:'सौरमंडल का सबसे बड़ा ग्रह कौन-सा है?',o:['पृथ्वी','मंगल','बृहस्पति','शुक्र'],a:2}
+];
+let qi=0,score=0,answered=false;
+const questionEl=document.getElementById('question'), optionsEl=document.getElementById('options'), feedback=document.getElementById('feedback'), nextBtn=document.getElementById('nextBtn'), scoreEl=document.getElementById('score');
+function renderQuestion(){
+ answered=false;feedback.textContent='';scoreEl.textContent='';nextBtn.disabled=true;
+ document.getElementById('quizCount').textContent=`प्रश्न ${qi+1} / ${questions.length}`;
+ questionEl.textContent=questions[qi].q;optionsEl.innerHTML='';
+ questions[qi].o.forEach((option,i)=>{
+  const b=document.createElement('button');b.className='option';b.textContent=option;
+  b.addEventListener('click',()=>choose(i));optionsEl.appendChild(b);
+ });
+}
+function choose(i){
+ if(answered)return;answered=true;
+ const correct=questions[qi].a;
+ [...optionsEl.children].forEach((b,index)=>{b.disabled=true;if(index===correct)b.classList.add('correct');if(index===i&&i!==correct)b.classList.add('wrong')});
+ if(i===correct){score++;feedback.textContent='सही जवाब! बहुत बढ़िया।';feedback.style.color='var(--green)'}
+ else{feedback.textContent='सही जवाब हाइलाइट किया गया है।';feedback.style.color='#b5473c'}
+ nextBtn.disabled=false;
+}
+nextBtn.addEventListener('click',()=>{
+ if(qi<questions.length-1){qi++;renderQuestion()}
+ else{questionEl.textContent='क्विज़ पूरा हुआ!';optionsEl.innerHTML='';feedback.textContent='';nextBtn.disabled=true;scoreEl.textContent=`आपका स्कोर: ${score} / ${questions.length}`;}
+});
+document.getElementById('restartBtn').addEventListener('click',()=>{qi=0;score=0;renderQuestion()});
+renderQuestion();
+</script>
+</body></html>
