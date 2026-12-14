@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 12 Maths | Study Master</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f5ff;color:#172554}
+header{background:linear-gradient(120deg,#123b8b,#2563eb);color:white;padding:28px 16px;text-align:center}
+header h1{margin:5px}
+header p{margin:8px}
+.container{max-width:850px;margin:auto;padding:15px}
+.search{width:100%;padding:14px;border:1px solid #ccc;border-radius:10px;font-size:16px;margin:10px 0 18px}
+.chapter{background:white;padding:16px;margin:12px 0;border-radius:12px;box-shadow:0 2px 9px #0001}
+.chapter h3{color:#1d4ed8;margin-top:0}
+button{background:#2563eb;color:white;border:0;padding:10px 16px;border-radius:7px;font-size:15px}
+.content{display:none;line-height:1.8;margin-top:15px}
+.content h4{color:#1d4ed8}
+footer{text-align:center;background:#123b8b;color:white;padding:18px;margin-top:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>📚 Study Master</h1>
+<p>कक्षा 12वीं MP Board गणित</p>
+<p>हिंदी माध्यम | Notes & Important Questions</p>
+</header>
+
+<div class="container">
+<h2>गणित के सभी अध्याय</h2>
+<input class="search" id="search" placeholder="अध्याय खोजें..." oninput="filterChapters()">
+
+<div id="chapters">
+
+<div class="chapter">
+<h3>1. संबंध एवं फलन</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>महत्वपूर्ण बातें</h4>
+<p>संबंध: A × B का कोई भी उपसमुच्चय संबंध कहलाता है।</p>
+<p>फलन: प्रत्येक इनपुट का एक निश्चित आउटपुट होता है।</p>
+<h4>प्रश्न</h4>
+<p>प्रश्न: एकैकी फलन किसे कहते हैं?</p>
+<p>उत्तर: जिसमें अलग-अलग अवयवों के प्रतिबिंब अलग-अलग हों।</p>
+</div></div>
+
+<div class="chapter">
+<h3>2. प्रतिलोम त्रिकोणमितीय फलन</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>महत्वपूर्ण सूत्र</h4>
+<p>sin⁻¹x + cos⁻¹x = π/2</p>
+<p>tan⁻¹x + cot⁻¹x = π/2</p>
+<p>tan⁻¹1 = π/4</p>
+<h4>प्रश्न</h4>
+<p>sin⁻¹(1/2) का मान ज्ञात कीजिए।</p>
+<p>उत्तर: π/6</p>
+</div></div>
+
+<div class="chapter">
+<h3>3. आव्यूह (Matrices)</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>परिभाषा</h4>
+<p>संख्याओं को पंक्तियों और स्तंभों में व्यवस्थित करने पर आव्यूह बनता है।</p>
+<h4>सूत्र</h4>
+<p>A + B = B + A</p>
+<p>AI = A</p>
+<h4>प्रश्न</h4>
+<p>शून्य आव्यूह किसे कहते हैं?</p>
+<p>उत्तर: जिस आव्यूह के सभी अवयव शून्य हों।</p>
+</div></div>
+
+<div class="chapter">
+<h3>4. सारणिक (Determinants)</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>सूत्र</h4>
+<p>|a b; c d| = ad - bc</p>
+<p>यदि |A| = 0 हो तो आव्यूह एकवचन होता है।</p>
+<h4>प्रश्न</h4>
+<p>|2 3; 4 5| का मान निकालिए।</p>
+<p>हल = 2×5 - 3×4 = 10 - 12 = -2</p>
+</div></div>
+
+<div class="chapter">
+<h3>5. सांतत्य तथा अवकलनीयता</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>महत्वपूर्ण सूत्र</h4>
+<p>d(xⁿ)/dx = nxⁿ⁻¹</p>
+<p>d(sin x)/dx = cos x</p>
+<p>d(cos x)/dx = -sin x</p>
+<h4>प्रश्न</h4>
+<p>x³ का अवकलज निकालिए।</p>
+<p>उत्तर: 3x²</p>
+</div></div>
+
+<div class="chapter">
+<h3>6. अवकलज के अनुप्रयोग</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>महत्वपूर्ण बातें</h4>
+<p>अवकलज से फलन की वर्धमानता और ह्रासमानता ज्ञात करते हैं।</p>
+<p>अधिकतम एवं न्यूनतम मान निकालने में भी इसका प्रयोग होता है।</p>
+<h4>प्रश्न</h4>
+<p>यदि f'(x) धनात्मक है, तो फलन कैसा होगा?</p>
+<p>उत्तर: वर्धमान।</p>
+</div></div>
+
+<div class="chapter">
+<h3>7. समाकलन (Integration)</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>सूत्र</h4>
+<p>∫xⁿ dx = xⁿ⁺¹/(n+1) + C</p>
+<p>∫cos x dx = sin x + C</p>
+<p>∫1/x dx = log|x| + C</p>
+<h4>प्रश्न</h4>
+<p>∫2x dx का मान निकालिए।</p>
+<p>उत्तर: x² + C</p>
+</div></div>
+
+<div class="chapter">
+<h3>8. समाकलनों के अनुप्रयोग</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>महत्वपूर्ण बातें</h4>
+<p>समाकलन का प्रयोग वक्रों के बीच का क्षेत्रफल ज्ञात करने में किया जाता है।</p>
+<h4>सूत्र</h4>
+<p>क्षेत्रफल = ∫[a से b] f(x) dx (जब फलन उस अंतराल में अऋणात्मक हो)।</p>
+</div></div>
+
+<div class="chapter">
+<h3>9. अवकल समीकरण</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>परिभाषा</h4>
+<p>जिस समीकरण में अवकलज उपस्थित हों, उसे अवकल समीकरण कहते हैं।</p>
+<h4>प्रश्न</h4>
+<p>अवकल समीकरण की कोटि किसे कहते हैं?</p>
+<p>उत्तर: उच्चतम कोटि के अवकलज की कोटि।</p>
+</div></div>
+
+<div class="chapter">
+<h3>10. सदिश बीजगणित</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>सूत्र</h4>
+<p>|a| = √(x²+y²+z²)</p>
+<p>a·b = |a||b|cosθ</p>
+<h4>प्रश्न</h4>
+<p>सदिश किसे कहते हैं?</p>
+<p>उत्तर: जिसमें परिमाण और दिशा दोनों हों।</p>
+</div></div>
+
+<div class="chapter">
+<h3>11. त्रिविमीय ज्यामिति</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>दूरी सूत्र</h4>
+<p>d = √[(x₂-x₁)²+(y₂-y₁)²+(z₂-z₁)²]</p>
+<h4>प्रश्न</h4>
+<p>त्रिविमीय ज्यामिति में कितने निर्देशांक होते हैं?</p>
+<p>उत्तर: तीन।</p>
+</div></div>
+
+<div class="chapter">
+<h3>12. रैखिक प्रोग्रामन</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>महत्वपूर्ण बातें</h4>
+<p>इसमें उद्देश्य फलन को अधिकतम या न्यूनतम किया जाता है।</p>
+<p>व्यवरोध और संभव क्षेत्र इसका महत्वपूर्ण भाग हैं।</p>
+</div></div>
+
+<div class="chapter">
+<h3>13. प्रायिकता</h3>
+<button onclick="toggle(this)">नोट्स देखें</button>
+<div class="content">
+<h4>सूत्र</h4>
+<p>P(A') = 1 - P(A)</p>
+<p>P(A) = अनुकूल परिणामों की संख्या / कुल समान संभावित परिणामों की संख्या।</p>
+<h4>प्रश्न</h4>
+<p>निश्चित घटना की प्रायिकता कितनी होती है?</p>
+<p>उत्तर: 1</p>
+</div></div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Study Master</p>
+<p>कक्षा 12वीं MP Board Study Material</p>
+</footer>
+
+<script>
+function toggle(btn){
+let content=btn.nextElementSibling;
+let show=content.style.display!=="block";
+content.style.display=show?"block":"none";
+btn.innerText=show?"नोट्स छिपाएँ":"नोट्स देखें";
+}
+function filterChapters(){
+let value=document.getElementById("search").value.toLowerCase();
+document.querySelectorAll(".chapter").forEach(item=>{
+item.style.display=item.innerText.toLowerCase().includes(value)?"block":"none";
+});
+}
+</script>
+
+</body>
+                    </html>
+  
